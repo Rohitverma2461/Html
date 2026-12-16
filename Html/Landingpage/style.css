@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+html {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: rgb(244, 244, 244);
+}
+
+body {
+  background-color: #121212;
+}
+
+.section-card .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.section-card .bottom .text h1 {
+  font-weight: 340;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+}
+.section-card .bottom .text p {
+  font-weight: 300;
+  font-size: 1.3rem;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: center;
+}
+
+/* reusable section layout */
+.section-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1rem;
+}
+.section-card .top {
+  width: 100%;
+}
+.section-card .top img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0.8rem;
+}
+.section-card .bottom {
+  background-color: #1e1e1e;
+  padding: 1.9rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.section-card .bottom .text button {
+  width: -moz-fit-content;
+  width: fit-content;
+  border: none;
+  outline: none;
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  margin-top: 3rem;
+}
+
+/* reverse layout for second section */
+.section-card.reverse {
+  flex-direction: column;
+}
+
+/* score section */
+section.score {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+section.score .up,
+section.score .dwn {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+}
+section.score .up .elements,
+section.score .dwn .elements {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+section.score .up .elements small,
+section.score .dwn .elements small {
+  opacity: 0.6;
+}
+section.score .up .elements h2,
+section.score .dwn .elements h2 {
+  font-size: 2.2rem;
+  font-weight: 370;
+}
+
+/* -------------------- */
+/* DESKTOP */
+/* -------------------- */
+@media (min-width: 900px) {
+  #heading {
+    font-size: 5rem;
+    width: 90%;
+  }
+  .section-card {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    align-items: stretch;
+  }
+  .section-card .top,
+  .section-card .bottom {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+  }
+  .section-card .bottom {
+    justify-content: space-between;
+    padding: 3rem;
+  }
+  .section-card .bottom .text {
+    gap: 1.5rem;
+  }
+  .section-card .bottom .text h1 {
+    width: 80%;
+    font-size: 3.5rem;
+  }
+  .section-card .bottom .text p {
+    width: 90%;
+    font-size: 1rem;
+  }
+  .section-card.reverse {
+    flex-direction: row-reverse;
+  }
+  .section-card.reverse .twopera {
+    display: flex;
+    flex-direction: row;
+  }
+  section.score {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    padding: 5rem;
+  }
+  section.score .elements small {
+    font-size: 0.8rem;
+  }
+  section.score .elements h2 {
+    font-size: 4rem;
+  }
+  .section-card.third {
+    flex-direction: row;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .section-card.third .twopera {
+    display: flex;
+    flex-direction: row;
+  }
+}
+/* -------------------- */
+/* LARGE SCREENS */
+/* -------------------- */
+@media (min-width: 1440px) {
+  .section-card .bottom .text {
+    max-width: 90%;
+    margin-top: 15rem;
+  }
+  .section-card .bottom .text h1 {
+    font-size: clamp(7rem, 2vw + 1rem, 8rem);
+  }
+  .section-card .bottom .text p {
+    font-size: clamp(2.5rem, 1vw + 0.5rem, 3rem);
+  }
+  .section-card .bottom .text button {
+    font-size: clamp(1rem, 1vw + 0.5rem, 1.5rem);
+    padding: clamp(0.7rem, 0.5vw + 0.5rem, 1.5rem) clamp(1rem, 1vw + 0.8rem, 2rem);
+    background-color: #ff6f61;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px;
+  }
+  section.score {
+    padding: 6.5rem 4rem;
+  }
+  section.score .up .elements small,
+  section.score .dwn .elements small {
+    font-size: 2rem;
+  }
+  section.score .up .elements h2,
+  section.score .dwn .elements h2 {
+    font-size: 7rem;
+  }
+}/*# sourceMappingURL=style.css.map */
